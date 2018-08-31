@@ -11,7 +11,7 @@ The first step is to use the React Native packager to build a production-mode Ja
 Then, in another window, do:
 
     curl -o index.bundle localhost:8081/index.bundle\?platform\=ios\&dev\=false\&minify\=false
-    curl -o index.bundle localhost:8081/index.bundle\?platform\=ios\&dev\=false\&minify\=false
+    curl -o index.bundle localhost:8081/index.bundle\?platform\=android\&dev\=false\&minify\=false
 
 You can use different combinations of the `dev` and `minify` flags to tweak the build. Sometimes the problem is minification, and sometimes it's the `dev` setting. The `dev` setting does three things:
 
