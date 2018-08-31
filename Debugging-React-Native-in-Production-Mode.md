@@ -10,9 +10,8 @@ The first step is to use the React Native packager to build a production-mode Ja
 
 Then, in another window, do:
 
-    curl -o index.ios.bundle localhost:8081/index.ios.bundle?platform=ios&dev=false&minify=false
-
-    curl -o index.android.bundle localhost:8081/index.android.bundle?platform=ios&dev=false&minify=false
+    curl -o index.bundle localhost:8081/index.bundle\?platform\=ios\&dev\=false\&minify\=false
+    curl -o index.bundle localhost:8081/index.bundle\?platform\=ios\&dev\=false\&minify\=false
 
 You can use different combinations of the `dev` and `minify` flags to tweak the build. Sometimes the problem is minification, and sometimes it's the `dev` setting. The `dev` setting does three things:
 
@@ -51,7 +50,7 @@ app.listen(8081, function () {
 
 Now you can launch the debug-mode native app using the normal `react-native run-ios`. The native app talks to the fake packager using the following endpoints, which serve the bundle we made earlier:
 
-* localhost:8081/index.ios.bundle?platform=ios&dev=true&minify=false - The main JS bundle
+* localhost:8081/index.bundle?platform=ios&dev=true&minify=false - The main JS bundle
 * localhost:8081/assets/path/to/some/image@2x.png?platform=ios&hash=beecdc37460ca27566cd3c5625140b08 - Individual non-JS assets
 * localhost:8081/status - Indicates that the packager is running
 
