@@ -3,8 +3,8 @@ Steps to integrate an exchange plugin into `edge-react-gui`.
 Modify `env.json` and `env.sample.json`
 See the sample file to see how to set up the api key. Mirror this in your local env.json file.
  
-**Add to Context**
-See how the keys are set up in `src/util/makeContext.js`
+**Add to EdgeCoreManager**
+See how the plugins are set up in `src/components/core/EdgeCoreManager.js`
 
 ### Logos. 
 **Android**
