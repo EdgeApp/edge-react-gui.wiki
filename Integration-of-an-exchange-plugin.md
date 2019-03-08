@@ -1,4 +1,5 @@
 Steps to integrate an exchange plugin into `edge-react-gui`.
+
 ### API keys
 Modify `env.json` and `env.sample.json`
 See the sample file to see how to set up the api key. Mirror this in your local env.json file.
@@ -39,7 +40,15 @@ If your plugin needs to have a user signed into an account for KYC , look at how
 `src/components/scene/CryptoExchangeQuoteScene.js`
 If your plugin requires an acknowledgement of some KYC feature look at how changelly is set up in the checkForKYC function. 
 
+# Core Plugin Checklist
 
+These are the steps you need to simply make the plugin available in the core, regardless of the user interface:
+
+1. Plugin exists in `edge-exchange-plugins`
+2. Plugin is exported from `edge-exchange-plugins/src/index.js`
+3. You have done `yarn updot edge-exchange-plugins && yarn postinstall` inside the edge-react-gui project
+4. You have added the plugin to `contextOptions` in `edge-react-gui/../EdgeCoreManager.js`
+5. If the plugin depends on `ENV.TOTLE_INIT`, you have added a `TOTLE_INIT` section to env.json.
 
 
 
