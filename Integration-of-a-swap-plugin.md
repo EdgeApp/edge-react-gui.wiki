@@ -28,15 +28,15 @@ These are the steps you need to simply make the plugin available in the wallet c
 
 1. Plugin exists in `edge-exchange-plugins`
 2. Plugin is exported from `edge-exchange-plugins/src/index.js`
-3. You have done `yarn updot edge-exchange-plugins && yarn postinstall` inside the edge-react-gui project
-4. You have added the plugin to `contextOptions` in `edge-react-gui/src/components/core/EdgeCoreManager.js`
+3. You have done `yarn updot edge-exchange-plugins && yarn postinstall` inside the edge-react-gui project to copy your local edge-exchange-plugins changes into the GUI.
+4. You have added the plugin to `swapPlugins` in `edge-react-gui/src/components/core/EdgeCoreManager.js`
 5. If the plugin depends on `ENV.FOO_INIT`, you have added a `FOO_INIT` section to env.json.
 
 ### API keys
 
 If you plugin depends on API keys, put them into an object called `FOO_INIT`, then edit `env.json` and `env.sample.json` to define this object.
 
-### Logos. 
+### Logos
 **Android**
 
 200x 70 in `android/app.src/main/res/mipmap-mdpi/ <filename_all_lower_case>.png`
@@ -57,7 +57,7 @@ If you plugin depends on API keys, put them into an object called `FOO_INIT`, th
 
 64 x 64 In `src/assets/images/exchange/<filename>.png`
 
-**Javascript files **
+**Javascript files**
 
 `src/components/scene/ExchangeSettingsScene.js` Look at how other plugins are integrated into these pages. 
 
