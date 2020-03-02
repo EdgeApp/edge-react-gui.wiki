@@ -30,7 +30,7 @@ These are the steps you need to simply make the plugin available in the wallet c
 
 1. Plugin exists in `edge-exchange-plugins`
 2. Plugin is exported from `edge-exchange-plugins/src/index.js`
-3. You have done `yarn updot edge-exchange-plugins && yarn postinstall` inside the edge-react-gui project to copy your local edge-exchange-plugins changes into the GUI.
+3. You have done `yarn updot edge-exchange-plugins && yarn prepare` inside the edge-react-gui project to copy your local edge-exchange-plugins changes into the GUI.
 4. You have added the plugin to `swapPlugins` in `edge-react-gui/src/util/corePlugins.js`
 5. If the plugin depends on `ENV.FOO_INIT`, you have added a `FOO_INIT` section to `env.json` & `env.example.json`.
 
